@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selamat Pagi Istriku</title>
+
+  <!-- Font romantis -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #d92b2b; /* merah */
+      font-family: "Playfair Display", serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+      min-height: 100vh;
+    }
+    /* Teks di luar bingkai */
+    .greeting {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(28px, 5vw, 56px);
+      color: #fff;
+      text-align: center;
+      margin: 0;
+      text-shadow: 0 3px 14px rgba(0,0,0,0.45);
+    }
+    .date {
+      font-size: clamp(14px, 2.2vw, 20px);
+      color: #fff;
+      text-align: center;
+      margin: 5px 0 20px;
+      font-weight: 700;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    }
+    /* Bingkai putih untuk video */
+    .frame {
+      background: #fff;
+      padding: 16px;
+      border-radius: 18px;
+      max-width: 900px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    video {
+      width: 100%;
+      height: auto; /* agar tidak terpotong */
+      display: block;
+      border-radius: 8px;
+      background: black;
+    }
+  </style>
+</head>
+<body>
+  <!-- Teks luar bingkai -->
+  <h1 class="greeting">selamat pagi istriku😘</h1>
+  <div class="date">Sabtu 9 Agustus 2025</div>
+
+  <!-- Bingkai putih berisi video -->
+  <div class="frame">
+    <video controls playsinline preload="metadata">
+      <source src="https://www.dropbox.com/scl/fi/v4u8lrqp1nxqzpxn79tci/lv_0_20250809091317.mp4?rlkey=muocv6sg504s1lxffksmd2azb&st=e1itru74&raw=1" type="video/mp4">
+      Browser Anda tidak mendukung tag video.
+    </video>
+  </div>
+</body>
+</html>
